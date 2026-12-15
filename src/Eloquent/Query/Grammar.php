@@ -153,7 +153,7 @@ class Grammar extends BaseGrammar
             $segments = explode(' ', $value);
 
             if ($prefixAlias) {
-                $segments[2] = $this->tablePrefix . $segments[2];
+                $segments[2] = $this->getTablePrefix() . $segments[2];
             }
 
             return $this->wrap($segments[0]) . ' as ' . $this->wrapValue($segments[2]);
