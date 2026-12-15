@@ -80,7 +80,7 @@ class SphinxConnection extends MySqlConnection
      */
     protected function getDefaultQueryGrammar()
     {
-        return new \Fobia\Database\SphinxConnection\Eloquent\Query\Grammar();
+        return new \Fobia\Database\SphinxConnection\Eloquent\Query\Grammar($this);
     }
 
     /**

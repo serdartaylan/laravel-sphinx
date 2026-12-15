@@ -148,7 +148,7 @@ class Model extends \Illuminate\Database\Eloquent\Model
     protected function newBaseQueryBuilder()
     {
         $conn = $this->getConnection();
-        $grammar = new QueryGrammar();
+        $grammar = new QueryGrammar($conn);
 
         return new QueryBuilder($conn, $grammar, $conn->getPostProcessor());
     }
